@@ -28,7 +28,7 @@ VECTORIA uses a tiered system to manage the trade-off between portability and pe
 
 The `Engine` attempts to use the most efficient kernel available. If a SIMD kernel fails or is unavailable for the current architecture, it **silently falls back** to the Reference kernel to ensure execution continuity.
 
-## Current Support Matrix (v1.1.2-delta)
+## Current Support Matrix (v1.2.1-sigma)
 
 | Op | Reference | ARM64 (NEON) | x86_64 (AVX2) |
 |----|:---------:|:------------:|:-------------:|
@@ -43,6 +43,15 @@ The `Engine` attempts to use the most efficient kernel available. If a SIMD kern
 | Exp | ✅ | ❌ | ❌ |
 | Sqrt | ✅ | ❌ | ❌ |
 | Log | ✅ | ❌ | ❌ |
+
+## Composed Semantic Operations (Reference-Only)
+
+Phase 7 introduced a suite of high-level operations built entirely from the reference primitives above. These operations prioritize numerical stability and semantic correctness over fused performance.
+
+*   **LayerNorm**: Broadcast-aware normalization using `Mean` and `Variance` composition.
+*   **LogSoftmax**: Numerically stable implementation using the log-sum-exp trick.
+*   **StableSoftmax**: Defined as `Exp(LogSoftmax(x))` to prevent overflow.
+*   **CrossEntropy**: Inference-only evaluation metric.
 
 *Note: `Exp`, `Sqrt`, `Log`, `Softmax` (composed), `LayerNorm` (composed), `LogSoftmax` (composed), `StableSoftmax` (composed), and `CrossEntropy` (composed) currently rely on Reference implementations.*
 
