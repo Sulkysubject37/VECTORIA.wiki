@@ -41,11 +41,12 @@ The `Engine` attempts to use the most efficient kernel available. If a SIMD kern
 | Sub | ✅ | ✅ | ✅ |
 | Div | ✅ | ✅ | ✅ |
 | Exp | ✅ | ❌ | ❌ |
+| Sqrt | ✅ | ❌ | ❌ |
 
-*Note: `Exp` and `Softmax` (composed) currently rely on Reference implementations.*
+*Note: `Exp`, `Sqrt`, `Softmax` (composed), and `LayerNorm` (composed) currently rely on Reference implementations.*
 
 ## References
 
-*   [docs/kernel_certification.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/kernel_certification.md)
-*   [asm/README.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/asm/README.md)
+*   [docs/kernel_certification.md](../kernel_certification.md)
+*   [asm/README.md](../../asm/README.md)
 *   `core/src/kernels/`

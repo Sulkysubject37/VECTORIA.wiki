@@ -31,4 +31,4 @@ Performance in VECTORIA is interpreted through the lens of **Memory Bandwidth** 
 ## References
 
 *   `benchmarks/`
-*   [docs/performance_model.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/performance_model.md)
+*   [docs/performance_model.md](../performance_model.md)

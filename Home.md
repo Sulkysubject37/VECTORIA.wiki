@@ -29,6 +29,6 @@ Unlike general-purpose machine learning frameworks, VECTORIA prioritizes **corre
 
 ## References
 
-*   [TRUTH.md (Authoritative Manifesto)](https://github.com/Sulkysubject37/VECTORIA/blob/main/TRUTH.md)
-*   [README.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/README.md)
-*   [docs/kernel_certification.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/kernel_certification.md)
+*   [TRUTH.md (Authoritative Manifesto)](../../TRUTH.md)
+*   [README.md](../../README.md)
+*   [docs/kernel_certification.md](../kernel_certification.md)

@@ -33,4 +33,4 @@ If a graph contains an unsupported op (e.g., a custom experimental kernel), `exp
 
 *   `core/src/lowering/coreml_lowering.cpp`
 *   `core/src/lowering/validation.cpp`
-*   [docs/deployment.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/deployment.md)
+*   [docs/deployment.md](../deployment.md)

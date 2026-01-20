@@ -30,4 +30,4 @@ The `Tracer` captures a linear log of events (`trace::EventType`) during executi
 ## References
 
 *   `core/src/trace.cpp`
-*   [docs/observability.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/observability.md)
+*   [docs/observability.md](../observability.md)

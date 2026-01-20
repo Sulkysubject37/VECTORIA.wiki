@@ -1,6 +1,6 @@
 # Determinism and Guarantees
 
-> **Note:** Formal determinism guarantees are defined in [TRUTH.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/TRUTH.md) (authoritative).
+> **Note:** Formal determinism guarantees are defined in [TRUTH.md](../../TRUTH.md) (authoritative).
 
 **Purpose:** Defines the hard boundaries of what is and isn't guaranteed regarding reproducibility.
 
@@ -29,5 +29,5 @@ Determinism is continuously verified by `core/tests/test_determinism_stress.cpp`
 
 ## References
 
-*   [docs/determinism.md](https://github.com/Sulkysubject37/VECTORIA/blob/main/docs/determinism.md)
+*   [docs/determinism.md](../determinism.md)
 *   `core/tests/test_determinism_stress.cpp`
